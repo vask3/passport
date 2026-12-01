@@ -1,0 +1,296 @@
+:root {
+  --red: #ec3750;
+  --orange: #ff8c37;
+  --dark: #121217;
+  --card-bg: #1e1e26;
+  --text: #f4f4f6;
+  --muted: #9ca3af;
+  --border: #2e2e3a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--dark);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+header {
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--red);
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+.github-btn {
+  background: var(--card-bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.github-btn:hover {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+.hero {
+  max-width: 1100px;
+  margin: 3.5rem auto;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(236, 55, 80, 0.15);
+  color: var(--red);
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+h1 {
+  font-size: 2.8rem;
+  line-height: 1.15;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  color: var(--muted);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.cta-group {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background: var(--red);
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s, background 0.2s;
+}
+
+.btn-primary:hover {
+  background: #d62840;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: var(--card-bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.15s;
+}
+
+.btn-secondary:hover {
+  border-color: var(--orange);
+  transform: translateY(-2px);
+}
+
+.passport-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  perspective: 1000px;
+}
+
+.passport {
+  width: 240px;
+  height: 340px;
+  background: linear-gradient(145deg, #1b1b20, #101014);
+  border-radius: 6px 16px 16px 6px;
+  border: 2px solid #2c2c35;
+  box-shadow: -8px 12px 30px rgba(0, 0, 0, 0.7), inset 4px 0 8px rgba(255, 255, 255, 0.05);
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+.passport:hover {
+  transform: rotateY(-12deg) rotateX(6deg);
+}
+
+.passport.scanned {
+  box-shadow: 0 0 35px rgba(236, 55, 80, 0.65);
+  border-color: var(--red);
+}
+
+.hc-flag {
+  background: var(--red);
+  color: #121217;
+  font-weight: 900;
+  font-size: 1.2rem;
+  padding: 0.4rem 0.8rem;
+  display: inline-block;
+  clip-path: polygon(0 0, 100% 0, 92% 50%, 100% 100%, 0 100%);
+  width: fit-content;
+  letter-spacing: -0.5px;
+}
+
+.passport-title {
+  text-align: center;
+  letter-spacing: 4px;
+  font-weight: 800;
+  font-size: 1.3rem;
+  color: #e5e7eb;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.passport-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: monospace;
+  color: #9ca3af;
+  font-size: 0.9rem;
+}
+
+.nfc-icon {
+  width: 28px;
+  height: 18px;
+  border: 2px solid #9ca3af;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nfc-icon::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 2px solid #9ca3af;
+}
+
+.scan-status {
+  margin-top: 1rem;
+  font-family: monospace;
+  font-size: 0.85rem;
+  color: var(--muted);
+  height: 1.5rem;
+  text-align: center;
+}
+
+.section {
+  max-width: 1100px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+}
+
+.section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid var(--red);
+  padding-left: 1rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.card h3 {
+  color: var(--text);
+  margin-bottom: 0.5rem;
+  font-size: 1.15rem;
+}
+
+.card p, .card li {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.card ul {
+  padding-left: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+code {
+  background: #121217;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  color: var(--orange);
+  font-size: 0.85rem;
+}
+
+footer {
+  text-align: center;
+  padding: 3rem 1rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-top: 4rem;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .cta-group {
+    justify-content: center;
+  }
+  h1 {
+    font-size: 2.2rem;
+  }
+}
