@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unofficial Hack Club NFC Passport</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <a href="#" class="logo">🚩 HC NFC Passport</a>
+    <a href="https://github.com" target="_blank" class="github-btn">@vask3-git on GitHub</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="badge">Unofficial Hardware Project</span>
+        <h1>3D-Printed NFC Passport for Attend</h1>
+        <p>
+          A flexible MJF nylon passport cover with a hidden internal NTAG215 pocket—engineered for reusable event check-ins on <strong>://hackclub.com</strong> and collecting physical hackathon visas.
+        </p>
+        <div class="cta-group">
+          <button class="btn-primary" id="simulateScanBtn">⚡ Simulate NFC Check-In</button>
+          <a href="#specs" class="btn-secondary">📐 Print Specs</a>
+        </div>
+      </div>
+
+      <div class="passport-stage">
+        <div class="passport" id="passportCard" title="Click to simulate NFC tap">
+          <div class="hc-flag">HACK CLUB</div>
+          <div class="passport-title">PASSPORT</div>
+          <div class="passport-footer">
+            <span>@vask3-git</span>
+            <div class="nfc-icon" title="Embedded NTAG215 Chip"></div>
+          </div>
+        </div>
+        <div class="scan-status" id="scanStatus">Click the passport cover to test NFC tap</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>How It Works with Attend</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>1. Rewritable NFC Token</h3>
+          <p>
+            Unlike single-use QR tickets (<code>attend:P:{uuid}</code>), Attend writes an unlocked URL token (<code>://hackclub.com/nfc/{token}</code>) directly to NTAG215 chips.
+          </p>
+        </div>
+        <div class="card">
+          <h3>2. Hidden Internal Pocket</h3>
+          <p>
+            A <code>30 × 30 × 0.8 mm</code> cavity is embedded inside the back cover with an inner spine slot—keeping the NTAG215 inlay completely invisible.
+          </p>
+        </div>
+        <div class="card">
+          <h3>3. Physical Visa Pages</h3>
+          <p>
+            Holds 24–32 saddle-stitched pages (<code>85 × 120 mm</code>) to collect hackathon stickers, organizer signatures, and custom rubber stamps.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="specs">
+      <h2>3D Print & Assembly Specs</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>🖨️ JLC3DP Settings</h3>
+          <ul>
+            <li><strong>Technology:</strong> MJF (Multi Jet Fusion)</li>
+            <li><strong>Material:</strong> <code>PA11-HP Nylon</code></li>
+            <li><strong>Finish:</strong> Dyed Black (or Natural for Rit Dye)</li>
+            <li><strong>Dimensions:</strong> <code>182 × 125 × 2.3 mm</code></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>🔧 Living Hinge Spine</h3>
+          <ul>
+            <li><strong>Spine Thickness:</strong> <code>0.6 mm</code></li>
+            <li><strong>Spine Width:</strong> <code>8 mm</code> (fits 6–8 folded sheets)</li>
+            <li><strong>Durability:</strong> PA11 flexes smoothly without snapping.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>🛠️ Assembly Guide</h3>
+          <ul>
+            <li>Clear residual nylon powder from the inner slot.</li>
+            <li>Slide in a thin <strong>NTAG215 inlay</strong> and seal with a drop of glue.</li>
+            <li>Attach outer paper pages to the inside covers (leave spine unglued).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Unofficial community project built for Hack Club events. Not an official ID or travel document.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
