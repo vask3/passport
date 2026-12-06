@@ -1,17 +1,16 @@
 # Unofficial Hack Club NFC Passport
 
-A custom, 3D-printed biometric-style passport designed for Hack Club hackathons and events powered by **[Attend](https://hackclub.com)**. It combines an embossed flexible nylon cover with a hidden, rewritable **NTAG215 NFC chip** for instant event check-ins and paper pages for collecting event stickers, stamps, and signatures.
+Hello this is a custom, 3D-printed designed for Hack Club hackathons and events powered by **[Attend](https://hackclub.com)**. 
 
-> **Disclaimer:** This is an unofficial community/fan-made hardware project. It is intended solely as a fun hackathon souvenir and check-in badge—not an official Hack Club ID or travel document.
-
+> **Disclaimer:** This is an unofficial community/fan-made hardware project.
 ---
 
 ## Features
 
-* **Standard Passport Dimensions (B7):** Measures `88 × 125 mm` closed (`182 × 125 mm` unfolded) to feel like a real passport.
-* **Hidden Internal NFC Pocket:** Features a built-in `30 × 30 × 0.8 mm` cavity inside the back cover with an inner spine slot to insert an NTAG215 inlay completely out of sight.
-* **Living Hinge Spine:** A `0.6 mm` thin flexible spine allows the cover to open and close smoothly without snapping.
-* **Embossed Cover Art:** Raised `0.5 mm` relief lettering featuring the Hack Club flag, `PASSPORT` title, and custom handle (`@vask3-git`).
+* **Standard Passport Dimensions (B7):** Measures `88 × 125 mm` closed (`182 × 125 mm` unfolded)
+* **Hidden Internal NFC Pocket:** Features a built-in `30 × 30 × 0.8 mm` cavity inside the back cover with 
+* **Living Hinge Spine:** A `0.6 mm` 
+* **Embossed Cover Art:** Raised `0.5 mm` relief lettering featuring the Hack Club flag, 
 * **Replaceable Paper Booklet:** Holds 24–32 pages (`85 × 120 mm` folded) for hackathon visas, stickers, and teammate autographs.
 
 ---
@@ -31,8 +30,8 @@ Unlike static QR codes—which are generated per event in the format `attend:P:{
 Recommended manufacturing settings (tested for **JLC3DP**):
 
 * **Technology:** MJF (Multi Jet Fusion)
-* **Material:** `PA11-HP Nylon` (chosen for superior flexibility and durability on the `0.6 mm` living hinge)
-* **Finish:** `Dyed Black` (or `Natural / Un-dyed` if dyeing at home with synthetic fabric dye like Rit Dye)
+* **Material:** `PA11-HP Nylon` 
+* **Finish:** `Dyed Black` (or `Natural / Un-dyed` if you want)
 * **Overall Dimensions:** `182 × 125 × 2.3 mm`
 
 ---
